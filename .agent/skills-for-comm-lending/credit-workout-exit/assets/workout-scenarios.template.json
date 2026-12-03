@@ -1,0 +1,9 @@
+{
+  "case_id": null,
+  "case_version": null,
+  "currency": null,
+  "periods_per_year": 1,
+  "baseline_scenario_id": null,
+  "scenarios": [],
+  "waterfall": null
+}

@@ -1,0 +1,10 @@
+{
+  "case_id": null,
+  "case_version": null,
+  "research_cutoff": null,
+  "queries": [],
+  "pivots": [],
+  "inaccessible_sources": [],
+  "entity_match_issues": [],
+  "usage_rights_issues": []
+}

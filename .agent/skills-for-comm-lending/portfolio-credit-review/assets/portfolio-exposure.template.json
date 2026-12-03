@@ -1,0 +1,9 @@
+{
+  "portfolio_id": null,
+  "snapshot_id": null,
+  "as_of": null,
+  "exposure_measure": null,
+  "base_currency": null,
+  "top_n": 5,
+  "exposures": []
+}

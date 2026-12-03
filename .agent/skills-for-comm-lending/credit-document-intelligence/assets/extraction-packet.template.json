@@ -1,0 +1,21 @@
+{
+  "packet_version": "1.0",
+  "case_id": null,
+  "case_version": null,
+  "document_id": null,
+  "document_version": null,
+  "sha256": null,
+  "source_evidence_id": null,
+  "document_type": null,
+  "language": null,
+  "page_count": null,
+  "usage_right_status": null,
+  "processing_location": null,
+  "extractor": {
+    "name": null,
+    "version": null
+  },
+  "fields": [],
+  "excluded_pages": [],
+  "open_issues": []
+}

@@ -1,0 +1,14 @@
+{
+  "case_id": null,
+  "case_version": null,
+  "evaluated_at": null,
+  "policy_pack": {
+    "id": null,
+    "version": null,
+    "effective_from": null,
+    "approved_by": null,
+    "source_locator": null
+  },
+  "facts": {},
+  "rules": []
+}

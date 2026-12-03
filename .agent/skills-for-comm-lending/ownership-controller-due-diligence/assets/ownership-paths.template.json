@@ -1,0 +1,7 @@
+{
+  "case_id": null,
+  "target_entity_id": null,
+  "max_depth": 10,
+  "max_paths": 1000,
+  "edges": []
+}
